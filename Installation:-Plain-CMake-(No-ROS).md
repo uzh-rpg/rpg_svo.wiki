@@ -56,8 +56,7 @@ If you don't want to make a system install, then you can replace the cmake comma
 
 #### vikit_common - Some useful tools that we need
 
-vikit for contains camera models, some math and interpolation functions that SVO needs.
-vikit is a catkin project, therefore, download it into your catkin workspace source folder.
+vikit contains camera models, some math and interpolation functions that SVO needs.
 
     cd workspace
     git clone https://github.com/uzh-rpg/rpg_vikit.git
