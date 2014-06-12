@@ -1,3 +1,5 @@
+> __NOTE__: Everyone can change and improve the wiki. Thanks in advance for your contributions!
+
 ### Installation Instructions
 
 * [Using ROS (default)](wiki/Installation:-ROS)
