@@ -2,6 +2,7 @@
 
 ### Installation Instructions
 
+* [General notes for ARM processors](wiki/Installation:-General-for-ARM-processors)
 * [Using ROS (default)](wiki/Installation:-ROS)
 * [No ROS (plain CMake)](wiki/Installation:-Plain-CMake-(No-ROS))
 
