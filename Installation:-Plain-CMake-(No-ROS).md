@@ -71,7 +71,7 @@ in `rpg_vikit/vikit_common/CMakeLists.txt` set the flag `USE_ROS` to _FALSE_.
 #### SVO
 
 Now we are ready to build SVO.
-Clone it into your catkin workspace
+Clone it into your workspace
 
     cd workspace
     git clone https://github.com/uzh-rpg/rpg_svo.git
