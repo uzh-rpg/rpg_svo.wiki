@@ -63,6 +63,7 @@ vikit contains camera models, some math and interpolation functions that SVO nee
 
 in `rpg_vikit/vikit_common/CMakeLists.txt` set the flag `USE_ROS` to _FALSE_.
 
+    cd rpg_vikit/vikit_common
     mkdir build
     cd build
     cmake ..
