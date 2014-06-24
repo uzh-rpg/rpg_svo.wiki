@@ -15,4 +15,4 @@
 
 ### More
 * [Notation](wiki/Notation)
-* [Obtaining Best Performance](wiki/Optaining-Best-Performance)
+* [Obtaining Best Performance](wiki/Obtaining-Best-Performance)
