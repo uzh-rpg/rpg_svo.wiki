@@ -37,7 +37,7 @@ Assuming that you have a ros node that publishes images on the topic `camera/ima
 
 ## SVO GUI
 
-Type `rosrun rqt_svo rqt_svo` to run the SVO widget that displays the number of tracked features, the frame rate and provides some interface buttons.
+Type `rosrun rqt_svo rqt_svo` to run the SVO widget that displays the number of tracked features, the frame rate and provides some interface buttons. If you do not see any reaction from GUI, you can type `svo` in `namespace` column(which is default name of this package).
 
 If the widget is not found, try this:
 
