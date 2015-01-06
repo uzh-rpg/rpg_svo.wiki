@@ -14,7 +14,7 @@ Sophus by Hauke Strasdat implements Lie groups that we need to describe rigid bo
     cmake ..
     make
 
-You don't need to install the library since `cmake ..` writes the package location to `~.cmake/packages/` where CMake can later find it.
+You don't need to install the library since `cmake ..` writes the package location to `~/.cmake/packages/` where CMake can later find it.
 
 #### Fast - Corner Detector
 
