@@ -1,5 +1,9 @@
 It is possible to build the `svo` library without ROS/CMake. Therefore, you will need to first install the following dependencies:
 
+#### Boost - c++ Librairies (thread and system are needed)
+
+    sudo apt-get install libboost-all-dev
+
 #### Eigen 3 - Linear algebra
 
     apt-get install libeigen3-dev
