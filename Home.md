@@ -16,3 +16,4 @@
 ### More
 * [Notation](wiki/Notation)
 * [Obtaining Best Performance](wiki/Obtaining-Best-Performance)
+* [Use SVO for Quadrotor State Estimation](https://pixhawk.org/dev/ros/visual_estimation)
