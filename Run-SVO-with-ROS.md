@@ -31,7 +31,7 @@ If you want to see the number of tracked features, fps and tracking quality, run
 
 Assuming that you have a ros node that publishes images on the topic `camera/image`.
 
-1. Calibrate your camera (see TODO) and save a new calibration file in `svo_ros/params/my_camera.yaml`.
+1. Calibrate your camera (see [Camera Calibration](https://github.com/uzh-rpg/rpg_svo/wiki/Camera-Calibration)) and save a new calibration file in `svo_ros/params/my_camera.yaml`.
 2. Adapt the launchfile in `svo_ros/launch/live.launch`: Change the topic and the link to the new calibration file.
 3. Start SVO using `roslaunch svo_ros live.launch`
 
