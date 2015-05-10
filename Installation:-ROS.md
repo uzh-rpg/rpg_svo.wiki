@@ -72,6 +72,7 @@ Clone it into your catkin workspace
     git clone https://github.com/uzh-rpg/rpg_svo.git
 
 If you installed g2o then set `HAVE_G2O` in `svo/CMakeLists.txt` to TRUE.
+
 If you installed g2o in `$HOME/installdir`, you can tell find_package by setting the environment variable `HAVE_G2O`
 
     export G2O_ROOT=$HOME/installdir
