@@ -8,18 +8,8 @@ Open a new console and start SVO with the prepared launchfile:
     
 Start RVIZ (Robot Visualizer) in a new console
 
-    rosrun rviz rviz
+    rosrun rviz rviz -d <PATH TO rpg_svo>/svo_ros/rviz_config.rviz
 
-and open the provided configuration file in `rpg_svo/svo_ros/rviz_config.rviz`. If loading the file closes the RVIZ window or something wierd happens try this: save your default configuration (OPTIONAL):
-
-    cp ~/.rviz/default.rviz ~/.rviz/default_bakup.rviz
-
-then, make the SVO configuration file the default:
-
-    cp rpg_svo/svo_ros/rviz_config.rviz ~/.rviz/default.rviz
-
-and start RVIZ again.
-    
 Now you are ready to start the rosbag. Open a new console and change to the directory where you have downloaded the example dataset. Then type:
 
     rosbag play airground_rig_s3_2013-03-18_21-38-48.bag
