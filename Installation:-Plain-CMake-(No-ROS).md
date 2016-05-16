@@ -72,6 +72,9 @@ in `rpg_vikit/vikit_common/CMakeLists.txt` set the flag `USE_ROS` to _FALSE_.
     cd build
     cmake ..
     make
+If you are getting with such message `By not providing "Findcatkin.cmake" in CMAKE_MODULE_PATH this project has
+asked CMake to find a package configuration file provided by "catkin", but
+CMake did not find one.` set the flag `USE_ROS` to _FALSE_ in `CMakeLists.txt`.
 
 #### SVO
 
