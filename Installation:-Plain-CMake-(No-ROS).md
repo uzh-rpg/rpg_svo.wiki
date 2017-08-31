@@ -45,7 +45,7 @@ To simplify installation we provide a CMake package that contains the fast detec
 #### g2o - General Graph Optimization _OPTIONAL_
 
 Only required if you want to run bundle adjustment. It is not necessary for visual odometry. In fact, we don't run it on our MAVs.
-g2o requires the following system dependencies: `cmake, libeigen3-dev, libsuitesparse-dev, libqt4-dev, qt4-qmake, libqglviewer-qt4-dev`, install them with `apt-get`
+g2o requires the following system dependencies: `cmake, libeigen3-dev, libsuitesparse-dev, qt5-qmake, libqglviewer-dev-qt5`, install them with `apt-get`
     
 I suggest an out-of-source build of g2o:
 
