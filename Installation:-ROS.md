@@ -37,8 +37,9 @@ g2o requires the following system dependencies: `cmake, libeigen3-dev, libsuites
 I suggest an out-of-source build of g2o:
 
     cd workspace
-    git clone https://github.com/RainerKuemmerle/g2o.git
-    cd g2o
+    wget https://github.com/RainerKuemmerle/g2o/archive/20160424_git.tar.gz -O g2o-20160424_git.tar.gz
+    tar xvzf g2o-20160424_git.tar.gz
+    cd g2o-20160424_git
     mkdir build
     cd build
     cmake ..
