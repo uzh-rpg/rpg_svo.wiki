@@ -16,6 +16,8 @@ Sophus by Hauke Strasdat implements Lie groups that we need to describe rigid bo
 
 You don't need to install the library since `cmake ..` writes the package location to `~/.cmake/packages/` where CMake can later find it.
 
+If `make` fails with the error `lvalue required as left operand of assignment` in `so2.cpp`, see [this issue](https://github.com/uzh-rpg/rpg_svo/issues/237). 
+
 #### Fast - Corner Detector
 
 The Fast detector by Edward Rosten is used to detect corners.
